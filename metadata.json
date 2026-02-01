@@ -1,0 +1,7 @@
+{
+  "name": "InsuranceClaimPaperwork.com",
+  "description": "A compassionate AI-powered platform designed to help homeowners navigate the stress of insurance claims with straight talk, custom guides, and expert advice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
